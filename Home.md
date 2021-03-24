@@ -12,28 +12,25 @@ some variables are included in the module to standardize the location between op
 ## Commands
 
 ```javascript
-require('bds_maneger_ali').home
-require('bds_maneger_ali').system
-require('bds_maneger_ali').server_dir
-require('bds_maneger_ali').electron
-require('bds_maneger_ali').command
-require('bds_maneger_ali').backup
-require('bds_maneger_ali').kill
-require('bds_maneger_ali').get_version
-require('bds_maneger_ali').version_Download
-require('bds_maneger_ali').date
-require('bds_maneger_ali').detect
+const {home, system, server_dir, electron, command, backup, kill, download, date, detect} = require('@the-bds-maneger/core').
 ```
-```
-home: User directory
-system: Which system is
-server_dir: server directory
-electron: is being used in electron
-command: send commands to the Server
-backup: create backups of the worlds
-kill: kill servers that have not been closed
-get_version: get a list of versions (pure list or Html5)
-version_Download: download any version of the Minecraft server
-date: dates
-detect: detect if there is a server before starting bds maneger
-```
+
+- home: User directory
+
+- system: Which system is
+
+- server_dir: server directory
+
+- electron: is being used in electron
+
+- command: send commands to the Server
+
+- backup: create backups of the worlds
+
+- kill: kill servers that have not been closed
+
+- download: download any version of the Minecraft server
+
+- date: dates
+
+- detect: detect if there is a server before starting bds maneger
