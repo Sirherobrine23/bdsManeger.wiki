@@ -1,12 +1,10 @@
 # Bds Maneger System Support
 
-## Information for users of Macbooks and iMacs with M1 processor
+## MacOS
+
+Use the docker image if you want to use the bedrock server, as Mojang has not yet released the files from the Minecraft Bedrock Server for MacOS (x64 and arm64)
 
 No information has been tested on M1 processors yet, please add to this documentation
-
-## MacOS with Intel processors
-
-Use the docker image if you want to use the bedrock server, as Mojang has not yet released the files from the Minecraft Bedrock Server
 
 ## Bedrock
 
@@ -25,6 +23,14 @@ We have a docker image to be used on all platforms, even in the ARM64 architectu
         - It was well tested in chroot with Linux deploy, the device heated up just being necessary to restart the device several times
 
         - 35 minutes to start the server
+
+* AWS ec2 arm64 
+    * 2 CPU, 1GB RAM, 30GB ssd:
+        - Start server with ~3 minutes
+
+        - Connection to the server may take more than 10 minutes
+
+so that we have support for Minecraft Bedrock Server (Dedicated server) on arm64 vote on this [mojang feedback page](https://feedback.minecraft.net/hc/en-us/community/posts/360022601432-Dedicated-Servers-for-ARM-Devices).
 
 ## Java
 
