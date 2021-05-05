@@ -1,3 +1,9 @@
+---
+layout: default
+title: Bds Maneger Core - System Support
+parent: Bds Maneger core
+---
+
 # Bds Maneger System Support
 
 ## MacOS
