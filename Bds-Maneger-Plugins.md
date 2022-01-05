@@ -2,28 +2,61 @@ A small script to manage plugins, textures and add-ons. Keeping up to date with 
 
 ## Module
 
-This module includes a `class` that starts the platform that will be managed. Returning an `Object` with the plugins installed and available for installation.
+Será uma módulo independente para o gerenciamento de Plugins, texturas e add-ons. Mas por enquanto só funciona com o Pocketmine-MP (Bds Platform: `pocketmine`). importe o módulo e utilise a função `PluginManeger` para iniciar o gerenciamento para a plataforma especificada.
 
 ## Repository Plugins
 
-The plugins will be saved within a public `URL`, local file or among several supported sites.
+As configurações do plugins será salvas no repository ([este repository](https://github.com/The-Bds-Maneger/Plugins_Repository)) no seguinte path `<platform/<fist letter lower>/<Plugin name>/config.y[a]ml`.
 
-## Configuration file to Plugin/Texture/Add-on
+## Configuration file to Plugins
 
 Todas a configuração do plugins, texturas e add-ons será salvas dentro do arquivo `config.yaml` ou `config.yml`. outros arquivos de configurações não será suportado, só se utilizar o script Javascript personalizado.
 
 Exemple to pocketmine:
 
 ```yml
-revision: 1.0
+revision: v1
 type: plugin
-minimun: 4.0
+minimun: 4.0 # Ainda não foi implorando.
 name: VanillaHopper
-uuid: 237bd46b-8980-4dda-89eb-a186b075d136
 versions:
   - version: 1.3.0
     from: poggit_pmmp
     poggit_id: 148860
+  - version: 1.2.0
+    from: poggit_pmmp
+    # omit poggit_id to download from API url
+```
+
+General example:
+
+```yml
+revision: v1
+type: <plugin|texture|custom>
+name: <Plugin Name>
+versions:
+  # <Example>
+  #
+  # From Poggit pmmp with ID
+  - version: <String Version>
+    type: poggit_pmmp
+    poggit_id: <String|Number>
+  # From Poggit without ID
+  - version: <String Version>
+    type: poggit_pmmp
+  # From Direct Url
+  - version: <String Version>
+    type: url
+    url: https://goog.le/ani8187amala
+  # From Github release Pages
+  - version: <String Version>
+    type: github_release
+    repository: <Github Repository>
+    file_name: <String File Name|undefined>
+  # file directly repository
+  - version: <String Version>
+    type: file
+    file: <File path on Repository>
 ```
 
 ### Custom script
