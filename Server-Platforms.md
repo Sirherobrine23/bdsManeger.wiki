@@ -18,6 +18,25 @@ Windows server core can give DLL errors, you can go after them and manually put 
 
 This is the server provided by Mojang Studios to host your own server at home. Runs on most systems running Openjdk 16+.
 
+### Java Installer
+
+#### `Windows java 18`
+
+Link: [Oracle Download Page](https://www.oracle.com/java/technologies/downloads/#jdk18-windows).
+
+#### `Debian/Ubuntu`
+
+* Run with `root` or `sudo`.
+
+```sh
+apt update
+JAVAVERSIONS="$(apt search openjdk|grep '/'|grep 'openjdk-'|sed 's|/| |g'|awk '{print $1}'|grep 'jre'|sed -e 's|-jre.*||g'|uniq)";
+case $JAVAVERSIONS in
+    *17* ) apt install -y openjdk-17*;;
+    *16* ) apt install -y openjdk-16*;;
+    *) echo "Unsupported Java Version, avaibles"; echo "$JAVAVERSIONS";exit 1;;
+esac
+```
 ## Pocketmine-MP (pmmp)
 
 Pocketmine-MP is a server written entirely in PHP and its main focus is its plugins, its code is completely open source.
