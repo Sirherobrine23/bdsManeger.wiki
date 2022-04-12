@@ -45,4 +45,6 @@ Bds Manager maintains several pre-build PHP binaries for android, macOS, Windows
 
 ## Spigot
 
-No description writers
+* From SpigotMC Wiki
+
+Founded in 2012, SpigotMC.org is home to the community behind the biggest Minecraft server software projects and provides a place for everyone involved with Minecraft servers to connect with each other whether they seeking help and support or sharing and showcasing their work. We provide a web forum, chat room and wiki for providing support as well as project hosting for content creators and hope that you too will become involved in this extensive and growing community of more than 300,000 members.
