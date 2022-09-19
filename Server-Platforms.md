@@ -14,6 +14,10 @@ This is the server provided by Mojang Studios for Minecraft Bedrock, it is still
 
 Windows server core can give DLL errors, you can go after them and manually put them in the system, we recommend you install all `c++ redistributed`.
 
+### Linux libssl
+
+Download and install [this package](http://ftp.br.debian.org/debian/pool/main/o/openssl/) to debian/ubuntu
+
 ## Minecraft Java Server
 
 This is the server provided by Mojang Studios to host your own server at home. Runs on most systems running Openjdk 16+.
